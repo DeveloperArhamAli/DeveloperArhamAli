@@ -1,9 +1,9 @@
-# 👋 Hi, I'm DeveloperArhamAli | MERN Stack Developer
+# Hi, I'm DeveloperArhamAli | MERN Stack Developer
 
-## 🚀 About Me
+## About Me
 I'm a passionate **MERN Stack Developer** with expertise in building modern web applications. I enjoy transforming ideas into functional, scalable, and user-friendly digital solutions.
 
-## 💻 Tech Stack
+## Tech Stack
 **Frontend:**
 - React.js | Next.js | TypeScript
 - Redux | Context API | React Query
